@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2eventsheet>
+    <!--All the 'name' attributes are ignored by Construct 2 - they are there for readability only.-->
+    <name>Event sheet 1</name>
+    <events>
+        <event-block sid="242897279820648">
+            <conditions>
+                <condition id="1" name="Is overlapping another object" sid="514448480331377" type="foam">
+                    <param id="0" name="Object">sensor</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="4" name="Set animation" sid="253860193638020" type="foam">
+                    <param id="0" name="Animation">&quot;merah&quot;</param>
+                    <param id="1" name="From">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="548221199091569">
+            <conditions>
+                <condition id="1" inverted="1" name="Is overlapping another object" sid="572173821481690" type="foam">
+                    <param id="0" name="Object">sensor</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="4" name="Set animation" sid="469387665355837" type="foam">
+                    <param id="0" name="Animation">&quot;biru&quot;</param>
+                    <param id="1" name="From">1</param>
+                </action>
+            </actions>
+        </event-block>
+    </events>
+</c2eventsheet>
