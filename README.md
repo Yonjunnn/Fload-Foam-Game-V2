@@ -44,7 +44,9 @@ This project was created to explore 2D game development and learn how to build i
 
 ## 👨‍💻 Developer
 
-Developed as a personal game development project using Construct 2.
+**Yuan Eka Pratama**
+
+Graphic Designer | Web Developer | Game Developer
 
 ---
 
