@@ -24,7 +24,7 @@ This project was created to explore 2D game development and learn how to build i
 
 ## 📸 Game Preview
 
-![Fload Foam Game Preview](Game/Preview/Preview.png)
+![Fload Foam Game Preview](Fload%20Foam%20Game/Preview/Preview.png)
 
 ## 🚀 How to Play
 
